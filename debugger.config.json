@@ -1,0 +1,9 @@
+{
+  "targetDir": "/mnt/e/luyao/GoProjects/NetbarOps/NetBar-Ops/netbar_ops_flutter",
+  "maxRounds": 3,
+  "model": "claude-opus-4-6",
+  "systemPrompt": "始终使用中文来输出思考过程以及回答问题",
+  "logSources": [
+  ],
+  "mcpServers": {}
+}
